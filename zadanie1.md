@@ -11,5 +11,6 @@ Rozmiar obrazu: "docker image ls"
 # Działanie aplikacji
 Strona główna: <br>
 <img width="434" height="339" alt="image" src="https://github.com/user-attachments/assets/81fa1092-84ea-442e-b93e-d961352f2e35" />
+<br>
 Wyświetlanie pogody: <br>
 <img width="469" height="510" alt="image" src="https://github.com/user-attachments/assets/5c48426a-8858-44f3-93fb-cf9145c9bed8" />
